@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% block title %}Error{% endblock %}{% block content %}<section class="panel"><div class="eyebrow">ERROR {{status_code}}</div><h1>We couldn't complete that request.</h1><p class="muted">{{message}}</p><a class="btn primary" href="/predict">Return to prediction form →</a></section>{% endblock %}

@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>{% block title %}Smart Mobility{% endblock %} · FleetIQ</title>
+    <link rel="stylesheet" href="/static/style.css" />
+    <script defer src="/static/script.js"></script>
+    {% block head %}{% endblock %}
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="navinner">
+        <a class="brand" href="/"
+          ><span class="mark">↗</span> FleetIQ <small>SMART MOBILITY</small></a
+        >
+        <nav>
+          <a href="/">Dashboard</a><a href="/predict">Predict</a
+          ><a href="/history">History</a
+          >
+        </nav>
+        <span class="navpill">● Historical scenario demo</span>
+      </div>
+    </header>
+    <main class="container">{% block content %}{% endblock %}</main>
+    <footer>
+      FleetIQ • Bicycle Rental Demand & Fleet Management • 2011–2012 Washington,
+      DC research scenario
+    </footer>
+  </body>
+</html>
